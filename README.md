@@ -2,8 +2,8 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 234
-- **With source attached:** 0 / 234
+- **Total solved:** 236
+- **With source attached:** 0 / 236
 - **Longest streak:** 8 days  |  **Current streak:** 5 days
 - **Contest rating:** 1114 (max 1299)
 
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 234 |
+| C++ | 236 |
 
 ### By rating
 
@@ -39,8 +39,8 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 |---|---|
 | 0800 | 75 |
 | 0900 | 30 |
-| 1000 | 25 |
-| 1100 | 24 |
+| 1000 | 26 |
+| 1100 | 25 |
 | 1200 | 29 |
 | 1300 | 15 |
 | 1400 | 5 |
@@ -55,11 +55,11 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | Tag | Count |
 |---|---|
 | `math` | 110 |
-| `greedy` | 100 |
+| `greedy` | 101 |
 | `implementation` | 60 |
 | `brute force` | 50 |
+| `sortings` | 34 |
 | `number theory` | 33 |
-| `sortings` | 32 |
 | `constructive algorithms` | 31 |
 | `strings` | 23 |
 | `binary search` | 21 |
@@ -202,6 +202,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 14B | [Young Photographer](problems/implementation/1000_14B-Young-Photographer) | 1000 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/B) |
 | 37A | [Towers](problems/sortings/1000_37A-Towers) | 1000 | `sortings` | — | [CF](https://codeforces.com/contest/37/problem/A) |
 | 43A | [Football](problems/strings/1000_43A-Football) | 1000 | `strings` | — | [CF](https://codeforces.com/contest/43/problem/A) |
+| 230A | [Dragons](problems/greedy/1000_230A-Dragons) | 1000 | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/230/problem/A) |
 | 499B | [Lecture](problems/implementation/1000_499B-Lecture) | 1000 | `implementation`, `strings` | — | [CF](https://codeforces.com/contest/499/problem/B) |
 | 1362A | [Johnny and Ancient Computer](problems/implementation/1000_1362A-Johnny-and-Ancient-Computer) | 1000 | `implementation` | — | [CF](https://codeforces.com/contest/1362/problem/A) |
 | 1411B | [Fair Numbers](problems/brute-force/1000_1411B-Fair-Numbers) | 1000 | `brute force`, `number theory` | — | [CF](https://codeforces.com/contest/1411/problem/B) |
@@ -224,6 +225,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2275C | [Unrequited Love](problems/brute-force/1000_2275C-Unrequited-Love) | 1000 | `brute force`, `data structures` | — | [CF](https://codeforces.com/contest/2275/problem/C) |
 | 2276B | [Replace and Compress](problems/implementation/1000_2276B-Replace-and-Compress) | 1000 | `implementation`, `strings` | — | [CF](https://codeforces.com/contest/2276/problem/B) |
 | 252A | [Little Xor](problems/brute-force/1100_252A-Little-Xor) | 1100 | `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/252/problem/A) |
+| 456A | [Laptops](problems/sortings/1100_456A-Laptops) | 1100 | `sortings` | — | [CF](https://codeforces.com/contest/456/problem/A) |
 | 919B | [Perfect Number](problems/binary-search/1100_919B-Perfect-Number) | 1100 | `binary search`, `brute force`, `dp`, `implementation`, `number theory` | — | [CF](https://codeforces.com/contest/919/problem/B) |
 | 1327A | [Sum of Odd Integers](problems/math/1100_1327A-Sum-of-Odd-Integers) | 1100 | `math` | — | [CF](https://codeforces.com/contest/1327/problem/A) |
 | 1335C | [Two Teams Composing](problems/binary-search/1100_1335C-Two-Teams-Composing) | 1100 | `binary search`, `greedy`, `implementation`, `sortings` | — | [CF](https://codeforces.com/contest/1335/problem/C) |
