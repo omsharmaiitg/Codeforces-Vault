@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 233
-- **With source attached:** 0 / 233
-- **Longest streak:** 8 days  |  **Current streak:** 4 days
+- **Total solved:** 234
+- **With source attached:** 0 / 234
+- **Longest streak:** 8 days  |  **Current streak:** 5 days
 - **Contest rating:** 1114 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 233 |
+| C++ | 234 |
 
 ### By rating
 
@@ -41,7 +41,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 0900 | 30 |
 | 1000 | 25 |
 | 1100 | 24 |
-| 1200 | 28 |
+| 1200 | 29 |
 | 1300 | 15 |
 | 1400 | 5 |
 | 1500 | 9 |
@@ -54,7 +54,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Tag | Count |
 |---|---|
-| `math` | 109 |
+| `math` | 110 |
 | `greedy` | 100 |
 | `implementation` | 60 |
 | `brute force` | 50 |
@@ -65,10 +65,10 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | `binary search` | 21 |
 | `dp` | 20 |
 | `data structures` | 18 |
+| `bitmasks` | 13 |
 | `two pointers` | 12 |
-| `bitmasks` | 12 |
 | `games` | 11 |
-| `combinatorics` | 9 |
+| `combinatorics` | 10 |
 | `geometry` | 5 |
 | `dfs and similar` | 5 |
 | `hashing` | 4 |
@@ -254,6 +254,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1272C | [Yet Another Broken Keyboard](problems/combinatorics/1200_1272C-Yet-Another-Broken-Keyboard) | 1200 | `combinatorics`, `dp`, `implementation` | — | [CF](https://codeforces.com/contest/1272/problem/C) |
 | 1487B | [Cat Cycle](problems/math/1200_1487B-Cat-Cycle) | 1200 | `math`, `number theory` | — | [CF](https://codeforces.com/contest/1487/problem/B) |
 | 1504B | [Flip the Bits](problems/constructive-algorithms/1200_1504B-Flip-the-Bits) | 1200 | `constructive algorithms`, `greedy`, `implementation`, `math` | — | [CF](https://codeforces.com/contest/1504/problem/B) |
+| 1514B | [AND 0, Sum Big](problems/bitmasks/1200_1514B-AND-0-Sum-Big) | 1200 | `bitmasks`, `combinatorics`, `math` | — | [CF](https://codeforces.com/contest/1514/problem/B) |
 | 1520D | [Same Differences](problems/data-structures/1200_1520D-Same-Differences) | 1200 | `data structures`, `hashing`, `math` | — | [CF](https://codeforces.com/contest/1520/problem/D) |
 | 1539C | [Stable Groups](problems/greedy/1200_1539C-Stable-Groups) | 1200 | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/1539/problem/C) |
 | 1541B | [Pleasant Pairs](problems/brute-force/1200_1541B-Pleasant-Pairs) | 1200 | `brute force`, `implementation`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1541/problem/B) |
