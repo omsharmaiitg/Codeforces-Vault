@@ -55,7 +55,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | Tag | Count |
 |---|---|
 | `math` | 110 |
-| `greedy` | 101 |
+| `greedy` | 102 |
 | `implementation` | 60 |
 | `brute force` | 50 |
 | `sortings` | 34 |
@@ -91,7 +91,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2289A | [Problem from Dolgoderevenskoye](problems/math/Unrated_2289A-Problem-from-Dolgoderevenskoye) | ? | `math`, `number theory` | — | [CF](https://codeforces.com/contest/2289/problem/A) |
 | 2292A | [Picnic for Two](problems/implementation/Unrated_2292A-Picnic-for-Two) | ? | `implementation`, `math` | — | [CF](https://codeforces.com/contest/2292/problem/A) |
 | 2292B | [Grapefruit Juice](problems/greedy/Unrated_2292B-Grapefruit-Juice) | ? | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/2292/problem/B) |
-| 2292C | [Finding Shapes in the Clouds](problems/constructive-algorithms/Unrated_2292C-Finding-Shapes-in-the-Clouds) | ? | `constructive algorithms`, `strings` | — | [CF](https://codeforces.com/contest/2292/problem/C) |
+| 2292C | [Finding Shapes in the Clouds](problems/constructive-algorithms/Unrated_2292C-Finding-Shapes-in-the-Clouds) | ? | `constructive algorithms`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2292/problem/C) |
 | 105669I | [Partition](problems/untagged/Unrated_105669I-Partition) | ? |  | — | [CF](https://codeforces.com/contest/105669/problem/I) |
 | 4A | [Watermelon](problems/brute-force/0800_4A-Watermelon) | 800 | `brute force`, `math` | — | [CF](https://codeforces.com/contest/4/problem/A) |
 | 14A | [Letter](problems/implementation/0800_14A-Letter) | 800 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/A) |
