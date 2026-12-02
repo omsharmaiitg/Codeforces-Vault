@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 236
-- **With source attached:** 0 / 236
-- **Longest streak:** 8 days  |  **Current streak:** 0 days
+- **Total solved:** 237
+- **With source attached:** 0 / 237
+- **Longest streak:** 8 days  |  **Current streak:** 1 days
 - **Contest rating:** 1114 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 236 |
+| C++ | 237 |
 
 ### By rating
 
@@ -41,7 +41,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 0900 | 30 |
 | 1000 | 26 |
 | 1100 | 25 |
-| 1200 | 29 |
+| 1200 | 30 |
 | 1300 | 15 |
 | 1400 | 5 |
 | 1500 | 9 |
@@ -56,13 +56,13 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 |---|---|
 | `math` | 110 |
 | `greedy` | 102 |
-| `implementation` | 60 |
-| `brute force` | 50 |
+| `implementation` | 61 |
+| `brute force` | 51 |
 | `sortings` | 34 |
 | `number theory` | 33 |
 | `constructive algorithms` | 31 |
 | `strings` | 23 |
-| `binary search` | 21 |
+| `binary search` | 22 |
 | `dp` | 20 |
 | `data structures` | 18 |
 | `bitmasks` | 13 |
@@ -252,6 +252,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 4B | [Before an Exam](problems/constructive-algorithms/1200_4B-Before-an-Exam) | 1200 | `constructive algorithms`, `greedy` | — | [CF](https://codeforces.com/contest/4/problem/B) |
 | 101A | [Homework](problems/greedy/1200_101A-Homework) | 1200 | `greedy` | — | [CF](https://codeforces.com/contest/101/problem/A) |
 | 961B | [Lecture Sleep](problems/data-structures/1200_961B-Lecture-Sleep) | 1200 | `data structures`, `dp`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/961/problem/B) |
+| 1011B | [Planning The Expedition](problems/binary-search/1200_1011B-Planning-The-Expedition) | 1200 | `binary search`, `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/1011/problem/B) |
 | 1076B | [Divisor Subtraction](problems/implementation/1200_1076B-Divisor-Subtraction) | 1200 | `implementation`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1076/problem/B) |
 | 1272C | [Yet Another Broken Keyboard](problems/combinatorics/1200_1272C-Yet-Another-Broken-Keyboard) | 1200 | `combinatorics`, `dp`, `implementation` | — | [CF](https://codeforces.com/contest/1272/problem/C) |
 | 1487B | [Cat Cycle](problems/math/1200_1487B-Cat-Cycle) | 1200 | `math`, `number theory` | — | [CF](https://codeforces.com/contest/1487/problem/B) |
