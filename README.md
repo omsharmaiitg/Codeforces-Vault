@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 237
-- **With source attached:** 0 / 237
-- **Longest streak:** 8 days  |  **Current streak:** 1 days
+- **Total solved:** 243
+- **With source attached:** 0 / 243
+- **Longest streak:** 8 days  |  **Current streak:** 2 days
 - **Contest rating:** 1114 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 237 |
+| C++ | 243 |
 
 ### By rating
 
@@ -39,10 +39,10 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 |---|---|
 | 0800 | 75 |
 | 0900 | 30 |
-| 1000 | 26 |
+| 1000 | 27 |
 | 1100 | 25 |
-| 1200 | 30 |
-| 1300 | 15 |
+| 1200 | 34 |
+| 1300 | 16 |
 | 1400 | 5 |
 | 1500 | 9 |
 | 1600 | 8 |
@@ -54,19 +54,19 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Tag | Count |
 |---|---|
-| `math` | 110 |
-| `greedy` | 102 |
-| `implementation` | 61 |
-| `brute force` | 51 |
-| `sortings` | 34 |
+| `math` | 112 |
+| `greedy` | 105 |
+| `implementation` | 64 |
+| `brute force` | 52 |
+| `sortings` | 36 |
 | `number theory` | 33 |
-| `constructive algorithms` | 31 |
+| `constructive algorithms` | 32 |
 | `strings` | 23 |
-| `binary search` | 22 |
-| `dp` | 20 |
-| `data structures` | 18 |
+| `binary search` | 23 |
+| `dp` | 21 |
+| `data structures` | 20 |
+| `two pointers` | 14 |
 | `bitmasks` | 13 |
-| `two pointers` | 12 |
 | `games` | 11 |
 | `combinatorics` | 10 |
 | `geometry` | 5 |
@@ -204,6 +204,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 43A | [Football](problems/strings/1000_43A-Football) | 1000 | `strings` | — | [CF](https://codeforces.com/contest/43/problem/A) |
 | 230A | [Dragons](problems/greedy/1000_230A-Dragons) | 1000 | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/230/problem/A) |
 | 499B | [Lecture](problems/implementation/1000_499B-Lecture) | 1000 | `implementation`, `strings` | — | [CF](https://codeforces.com/contest/499/problem/B) |
+| 816A | [Karen and Morning](problems/brute-force/1000_816A-Karen-and-Morning) | 1000 | `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/816/problem/A) |
 | 1362A | [Johnny and Ancient Computer](problems/implementation/1000_1362A-Johnny-and-Ancient-Computer) | 1000 | `implementation` | — | [CF](https://codeforces.com/contest/1362/problem/A) |
 | 1411B | [Fair Numbers](problems/brute-force/1000_1411B-Fair-Numbers) | 1000 | `brute force`, `number theory` | — | [CF](https://codeforces.com/contest/1411/problem/B) |
 | 1418A | [Buying Torches](problems/math/1000_1418A-Buying-Torches) | 1000 | `math` | — | [CF](https://codeforces.com/contest/1418/problem/A) |
@@ -251,7 +252,9 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2276C | [Subarrays](problems/math/1100_2276C-Subarrays) | 1100 | `math`, `number theory` | — | [CF](https://codeforces.com/contest/2276/problem/C) |
 | 4B | [Before an Exam](problems/constructive-algorithms/1200_4B-Before-an-Exam) | 1200 | `constructive algorithms`, `greedy` | — | [CF](https://codeforces.com/contest/4/problem/B) |
 | 101A | [Homework](problems/greedy/1200_101A-Homework) | 1200 | `greedy` | — | [CF](https://codeforces.com/contest/101/problem/A) |
+| 433B | [Kuriyama Mirai's Stones](problems/dp/1200_433B-Kuriyama-Mirais-Stones) | 1200 | `dp`, `implementation`, `sortings` | — | [CF](https://codeforces.com/contest/433/problem/B) |
 | 961B | [Lecture Sleep](problems/data-structures/1200_961B-Lecture-Sleep) | 1200 | `data structures`, `dp`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/961/problem/B) |
+| 1006C | [Three Parts of the Array](problems/binary-search/1200_1006C-Three-Parts-of-the-Array) | 1200 | `binary search`, `data structures`, `two pointers` | — | [CF](https://codeforces.com/contest/1006/problem/C) |
 | 1011B | [Planning The Expedition](problems/binary-search/1200_1011B-Planning-The-Expedition) | 1200 | `binary search`, `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/1011/problem/B) |
 | 1076B | [Divisor Subtraction](problems/implementation/1200_1076B-Divisor-Subtraction) | 1200 | `implementation`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1076/problem/B) |
 | 1272C | [Yet Another Broken Keyboard](problems/combinatorics/1200_1272C-Yet-Another-Broken-Keyboard) | 1200 | `combinatorics`, `dp`, `implementation` | — | [CF](https://codeforces.com/contest/1272/problem/C) |
@@ -263,6 +266,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1541B | [Pleasant Pairs](problems/brute-force/1200_1541B-Pleasant-Pairs) | 1200 | `brute force`, `implementation`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1541/problem/B) |
 | 1546B | [AquaMoon and Stolen String](problems/interactive/1200_1546B-AquaMoon-and-Stolen-String) | 1200 | `interactive`, `math` | — | [CF](https://codeforces.com/contest/1546/problem/B) |
 | 1613C | [Poisoned Dagger](problems/binary-search/1200_1613C-Poisoned-Dagger) | 1200 | `binary search` | — | [CF](https://codeforces.com/contest/1613/problem/C) |
+| 1738B | [Prefix Sum Addicts](problems/constructive-algorithms/1200_1738B-Prefix-Sum-Addicts) | 1200 | `constructive algorithms`, `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/1738/problem/B) |
 | 1790D | [Matryoshkas](problems/data-structures/1200_1790D-Matryoshkas) | 1200 | `data structures`, `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/1790/problem/D) |
 | 1800D | [Remove Two Letters](problems/data-structures/1200_1800D-Remove-Two-Letters) | 1200 | `data structures`, `greedy`, `hashing`, `strings` | — | [CF](https://codeforces.com/contest/1800/problem/D) |
 | 1832C | [Contrast Value](problems/greedy/1200_1832C-Contrast-Value) | 1200 | `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1832/problem/C) |
@@ -270,6 +274,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1872D | [Plus Minus Permutation](problems/math/1200_1872D-Plus-Minus-Permutation) | 1200 | `math` | — | [CF](https://codeforces.com/contest/1872/problem/D) |
 | 1909B | [Make Almost Equal With Mod](problems/bitmasks/1200_1909B-Make-Almost-Equal-With-Mod) | 1200 | `bitmasks`, `constructive algorithms`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1909/problem/B) |
 | 1925B | [A Balanced Problemset?](problems/brute-force/1200_1925B-A-Balanced-Problemset) | 1200 | `brute force`, `greedy`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1925/problem/B) |
+| 2000D | [Right Left Wrong](problems/greedy/1200_2000D-Right-Left-Wrong) | 1200 | `greedy`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/2000/problem/D) |
 | 2041E | [Beautiful Array](problems/constructive-algorithms/1200_2041E-Beautiful-Array) | 1200 | `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2041/problem/E) |
 | 2048C | [Kevin and Binary Strings](problems/bitmasks/1200_2048C-Kevin-and-Binary-Strings) | 1200 | `bitmasks`, `brute force`, `greedy`, `implementation`, `strings` | — | [CF](https://codeforces.com/contest/2048/problem/C) |
 | 2051D | [Counting Pairs](problems/binary-search/1200_2051D-Counting-Pairs) | 1200 | `binary search`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/2051/problem/D) |
@@ -289,6 +294,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1661B | [Getting Zero](problems/bitmasks/1300_1661B-Getting-Zero) | 1300 | `bitmasks`, `brute force`, `dfs and similar`, `dp`, `graphs`, `greedy`, `shortest paths` | — | [CF](https://codeforces.com/contest/1661/problem/B) |
 | 1899D | [Yarik and Musical Notes](problems/hashing/1300_1899D-Yarik-and-Musical-Notes) | 1300 | `hashing`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1899/problem/D) |
 | 1913C | [Game with Multiset](problems/binary-search/1300_1913C-Game-with-Multiset) | 1300 | `binary search`, `bitmasks`, `brute force`, `greedy` | — | [CF](https://codeforces.com/contest/1913/problem/C) |
+| 1915E | [Romantic Glasses](problems/data-structures/1300_1915E-Romantic-Glasses) | 1300 | `data structures`, `greedy`, `math` | — | [CF](https://codeforces.com/contest/1915/problem/E) |
 | 2041A | [The Bento Box Adventure](problems/implementation/1300_2041A-The-Bento-Box-Adventure) | 1300 | `implementation`, `sortings` | — | [CF](https://codeforces.com/contest/2041/problem/A) |
 | 2049B | [pspspsps](problems/brute-force/1300_2049B-pspspsps) | 1300 | `brute force`, `constructive algorithms`, `graph matchings`, `implementation` | — | [CF](https://codeforces.com/contest/2049/problem/B) |
 | 2116B | [Gellyfish and Baby's Breath](problems/greedy/1300_2116B-Gellyfish-and-Babys-Breath) | 1300 | `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/2116/problem/B) |
