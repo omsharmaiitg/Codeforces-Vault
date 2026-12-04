@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 243
-- **With source attached:** 0 / 243
-- **Longest streak:** 8 days  |  **Current streak:** 0 days
+- **Total solved:** 244
+- **With source attached:** 0 / 244
+- **Longest streak:** 8 days  |  **Current streak:** 3 days
 - **Contest rating:** 1114 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 243 |
+| C++ | 244 |
 
 ### By rating
 
@@ -42,7 +42,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1000 | 27 |
 | 1100 | 25 |
 | 1200 | 34 |
-| 1300 | 16 |
+| 1300 | 17 |
 | 1400 | 5 |
 | 1500 | 9 |
 | 1600 | 8 |
@@ -55,14 +55,14 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | Tag | Count |
 |---|---|
 | `math` | 112 |
-| `greedy` | 105 |
-| `implementation` | 64 |
-| `brute force` | 52 |
+| `greedy` | 106 |
+| `implementation` | 65 |
+| `brute force` | 53 |
 | `sortings` | 36 |
 | `number theory` | 33 |
 | `constructive algorithms` | 32 |
+| `binary search` | 24 |
 | `strings` | 23 |
-| `binary search` | 23 |
 | `dp` | 21 |
 | `data structures` | 20 |
 | `two pointers` | 14 |
@@ -300,6 +300,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2116B | [Gellyfish and Baby's Breath](problems/greedy/1300_2116B-Gellyfish-and-Babys-Breath) | 1300 | `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/2116/problem/B) |
 | 2240C | [Nim Game Is XOR Game](problems/games/1300_2240C-Nim-Game-Is-XOR-Game) | 1300 | `games`, `greedy` | — | [CF](https://codeforces.com/contest/2240/problem/C) |
 | 2242C | [Unstable Elements](problems/brute-force/1300_2242C-Unstable-Elements) | 1300 | `brute force`, `data structures`, `implementation`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/2242/problem/C) |
+| 2275D | [Precision Alignment](problems/binary-search/1300_2275D-Precision-Alignment) | 1300 | `binary search`, `brute force`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/2275/problem/D) |
 | 279B | [Books](problems/binary-search/1400_279B-Books) | 1400 | `binary search`, `brute force`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/279/problem/B) |
 | 1974D | [Ingenuity-2](problems/constructive-algorithms/1400_1974D-Ingenuity-2) | 1400 | `constructive algorithms`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1974/problem/D) |
 | 2038L | [Bridge Renovation](problems/brute-force/1400_2038L-Bridge-Renovation) | 1400 | `brute force`, `dp`, `greedy`, `math`, `two pointers` | — | [CF](https://codeforces.com/contest/2038/problem/L) |
