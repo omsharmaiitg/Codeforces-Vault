@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 244
-- **With source attached:** 0 / 244
-- **Longest streak:** 8 days  |  **Current streak:** 0 days
+- **Total solved:** 247
+- **With source attached:** 0 / 247
+- **Longest streak:** 8 days  |  **Current streak:** 4 days
 - **Contest rating:** 1114 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 244 |
+| C++ | 247 |
 
 ### By rating
 
@@ -48,23 +48,23 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1600 | 8 |
 | 1700 | 6 |
 | 1800 | 3 |
-| Unrated | 5 |
+| Unrated | 8 |
 
 ### By tag
 
 | Tag | Count |
 |---|---|
-| `math` | 112 |
-| `greedy` | 106 |
+| `math` | 114 |
+| `greedy` | 107 |
 | `implementation` | 65 |
 | `brute force` | 53 |
 | `sortings` | 36 |
 | `number theory` | 33 |
-| `constructive algorithms` | 32 |
+| `constructive algorithms` | 33 |
 | `binary search` | 24 |
 | `strings` | 23 |
+| `data structures` | 21 |
 | `dp` | 21 |
-| `data structures` | 20 |
 | `two pointers` | 14 |
 | `bitmasks` | 13 |
 | `games` | 11 |
@@ -92,6 +92,9 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2292A | [Picnic for Two](problems/implementation/Unrated_2292A-Picnic-for-Two) | ? | `implementation`, `math` | — | [CF](https://codeforces.com/contest/2292/problem/A) |
 | 2292B | [Grapefruit Juice](problems/greedy/Unrated_2292B-Grapefruit-Juice) | ? | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/2292/problem/B) |
 | 2292C | [Finding Shapes in the Clouds](problems/constructive-algorithms/Unrated_2292C-Finding-Shapes-in-the-Clouds) | ? | `constructive algorithms`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2292/problem/C) |
+| 2294A | [Domino String](problems/greedy/Unrated_2294A-Domino-String) | ? | `greedy` | — | [CF](https://codeforces.com/contest/2294/problem/A) |
+| 2294B | [Koshary II](problems/constructive-algorithms/Unrated_2294B-Koshary-II) | ? | `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/B) |
+| 2294C | [Double Split Experiment](problems/data-structures/Unrated_2294C-Double-Split-Experiment) | ? | `data structures`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
 | 105669I | [Partition](problems/untagged/Unrated_105669I-Partition) | ? |  | — | [CF](https://codeforces.com/contest/105669/problem/I) |
 | 4A | [Watermelon](problems/brute-force/0800_4A-Watermelon) | 800 | `brute force`, `math` | — | [CF](https://codeforces.com/contest/4/problem/A) |
 | 14A | [Letter](problems/implementation/0800_14A-Letter) | 800 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/A) |
