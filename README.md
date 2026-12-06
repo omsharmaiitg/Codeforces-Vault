@@ -63,8 +63,8 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | `constructive algorithms` | 33 |
 | `binary search` | 24 |
 | `strings` | 23 |
+| `dp` | 22 |
 | `data structures` | 21 |
-| `dp` | 21 |
 | `two pointers` | 14 |
 | `bitmasks` | 13 |
 | `games` | 11 |
@@ -94,7 +94,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2292C | [Finding Shapes in the Clouds](problems/constructive-algorithms/Unrated_2292C-Finding-Shapes-in-the-Clouds) | ? | `constructive algorithms`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2292/problem/C) |
 | 2294A | [Domino String](problems/greedy/Unrated_2294A-Domino-String) | ? | `greedy` | — | [CF](https://codeforces.com/contest/2294/problem/A) |
 | 2294B | [Koshary II](problems/constructive-algorithms/Unrated_2294B-Koshary-II) | ? | `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/B) |
-| 2294C | [Double Split Experiment](problems/brute-force/Unrated_2294C-Double-Split-Experiment) | ? | `brute force`, `data structures`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
+| 2294C | [Double Split Experiment](problems/brute-force/Unrated_2294C-Double-Split-Experiment) | ? | `brute force`, `data structures`, `dp`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
 | 105669I | [Partition](problems/untagged/Unrated_105669I-Partition) | ? |  | — | [CF](https://codeforces.com/contest/105669/problem/I) |
 | 4A | [Watermelon](problems/brute-force/0800_4A-Watermelon) | 800 | `brute force`, `math` | — | [CF](https://codeforces.com/contest/4/problem/A) |
 | 14A | [Letter](problems/implementation/0800_14A-Letter) | 800 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/A) |
