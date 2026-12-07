@@ -2,8 +2,8 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 251
-- **With source attached:** 0 / 251
+- **Total solved:** 255
+- **With source attached:** 0 / 255
 - **Longest streak:** 8 days  |  **Current streak:** 6 days
 - **Contest rating:** 1212 (max 1299)
 
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 251 |
+| C++ | 255 |
 
 ### By rating
 
@@ -43,8 +43,8 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1100 | 25 |
 | 1200 | 34 |
 | 1300 | 20 |
-| 1400 | 5 |
-| 1500 | 9 |
+| 1400 | 8 |
+| 1500 | 10 |
 | 1600 | 9 |
 | 1700 | 6 |
 | 1800 | 3 |
@@ -54,17 +54,17 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Tag | Count |
 |---|---|
-| `math` | 115 |
-| `greedy` | 107 |
-| `implementation` | 65 |
-| `brute force` | 55 |
-| `sortings` | 37 |
+| `math` | 116 |
+| `greedy` | 108 |
+| `implementation` | 67 |
+| `brute force` | 56 |
+| `sortings` | 38 |
+| `constructive algorithms` | 34 |
 | `number theory` | 33 |
-| `constructive algorithms` | 33 |
-| `binary search` | 28 |
+| `binary search` | 32 |
 | `strings` | 23 |
 | `data structures` | 22 |
-| `dp` | 22 |
+| `dp` | 21 |
 | `two pointers` | 16 |
 | `bitmasks` | 13 |
 | `combinatorics` | 11 |
@@ -94,7 +94,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2292C | [Finding Shapes in the Clouds](problems/constructive-algorithms/Unrated_2292C-Finding-Shapes-in-the-Clouds) | ? | `constructive algorithms`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2292/problem/C) |
 | 2294A | [Domino String](problems/greedy/Unrated_2294A-Domino-String) | ? | `greedy` | — | [CF](https://codeforces.com/contest/2294/problem/A) |
 | 2294B | [Koshary II](problems/constructive-algorithms/Unrated_2294B-Koshary-II) | ? | `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/B) |
-| 2294C | [Double Split Experiment](problems/brute-force/Unrated_2294C-Double-Split-Experiment) | ? | `brute force`, `data structures`, `dp`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
+| 2294C | [Double Split Experiment](problems/brute-force/Unrated_2294C-Double-Split-Experiment) | ? | `brute force`, `data structures`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
 | 105669I | [Partition](problems/untagged/Unrated_105669I-Partition) | ? |  | — | [CF](https://codeforces.com/contest/105669/problem/I) |
 | 4A | [Watermelon](problems/brute-force/0800_4A-Watermelon) | 800 | `brute force`, `math` | — | [CF](https://codeforces.com/contest/4/problem/A) |
 | 14A | [Letter](problems/implementation/0800_14A-Letter) | 800 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/A) |
@@ -308,11 +308,15 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2242C | [Unstable Elements](problems/brute-force/1300_2242C-Unstable-Elements) | 1300 | `brute force`, `data structures`, `implementation`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/2242/problem/C) |
 | 2275D | [Precision Alignment](problems/binary-search/1300_2275D-Precision-Alignment) | 1300 | `binary search`, `brute force`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/2275/problem/D) |
 | 279B | [Books](problems/binary-search/1400_279B-Books) | 1400 | `binary search`, `brute force`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/279/problem/B) |
+| 670D1 | [Magic Powder - 1](problems/binary-search/1400_670D1-Magic-Powder---1) | 1400 | `binary search`, `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/670/problem/D1) |
+| 1201C | [Maximum Median](problems/binary-search/1400_1201C-Maximum-Median) | 1400 | `binary search`, `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/1201/problem/C) |
+| 1907D | [Jumping Through Segments](problems/binary-search/1400_1907D-Jumping-Through-Segments) | 1400 | `binary search`, `constructive algorithms` | — | [CF](https://codeforces.com/contest/1907/problem/D) |
 | 1974D | [Ingenuity-2](problems/constructive-algorithms/1400_1974D-Ingenuity-2) | 1400 | `constructive algorithms`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1974/problem/D) |
 | 2038L | [Bridge Renovation](problems/brute-force/1400_2038L-Bridge-Renovation) | 1400 | `brute force`, `dp`, `greedy`, `math`, `two pointers` | — | [CF](https://codeforces.com/contest/2038/problem/L) |
 | 2038C | [DIY](problems/data-structures/1400_2038C-DIY) | 1400 | `data structures`, `geometry`, `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/2038/problem/C) |
 | 2045C | [Saraga](problems/greedy/1400_2045C-Saraga) | 1400 | `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2045/problem/C) |
 | 545C | [Woodcutters](problems/dp/1500_545C-Woodcutters) | 1500 | `dp`, `greedy` | — | [CF](https://codeforces.com/contest/545/problem/C) |
+| 670D2 | [Magic Powder - 2](problems/binary-search/1500_670D2-Magic-Powder---2) | 1500 | `binary search`, `implementation` | — | [CF](https://codeforces.com/contest/670/problem/D2) |
 | 702C | [Cellular Network](problems/binary-search/1500_702C-Cellular-Network) | 1500 | `binary search`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/702/problem/C) |
 | 1575J | [Jeopardy of Dropped Balls](problems/binary-search/1500_1575J-Jeopardy-of-Dropped-Balls) | 1500 | `binary search`, `brute force`, `dsu`, `implementation` | — | [CF](https://codeforces.com/contest/1575/problem/J) |
 | 1776L | [Controllers](problems/binary-search/1500_1776L-Controllers) | 1500 | `binary search`, `math` | — | [CF](https://codeforces.com/contest/1776/problem/L) |
