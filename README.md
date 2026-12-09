@@ -2,8 +2,8 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 255
-- **With source attached:** 0 / 255
+- **Total solved:** 258
+- **With source attached:** 0 / 258
 - **Longest streak:** 8 days  |  **Current streak:** 0 days
 - **Contest rating:** 1212 (max 1299)
 
@@ -31,23 +31,23 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 255 |
+| C++ | 258 |
 
 ### By rating
 
 | Rating | Count |
 |---|---|
 | 0800 | 75 |
-| 0900 | 30 |
+| 0900 | 31 |
 | 1000 | 27 |
-| 1100 | 25 |
+| 1100 | 26 |
 | 1200 | 34 |
 | 1300 | 20 |
 | 1400 | 8 |
 | 1500 | 10 |
 | 1600 | 9 |
 | 1700 | 6 |
-| 1800 | 3 |
+| 1800 | 4 |
 | Unrated | 8 |
 
 ### By tag
@@ -56,16 +56,16 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 |---|---|
 | `math` | 116 |
 | `greedy` | 108 |
-| `implementation` | 67 |
-| `brute force` | 56 |
-| `sortings` | 38 |
+| `implementation` | 69 |
+| `brute force` | 57 |
+| `sortings` | 40 |
 | `constructive algorithms` | 34 |
+| `binary search` | 34 |
 | `number theory` | 33 |
-| `binary search` | 32 |
 | `strings` | 23 |
+| `dp` | 23 |
 | `data structures` | 22 |
-| `dp` | 21 |
-| `two pointers` | 16 |
+| `two pointers` | 17 |
 | `bitmasks` | 13 |
 | `combinatorics` | 11 |
 | `games` | 11 |
@@ -172,6 +172,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2275A | [In Search of Convenience](problems/geometry/0800_2275A-In-Search-of-Convenience) | 800 | `geometry`, `implementation` | — | [CF](https://codeforces.com/contest/2275/problem/A) |
 | 2276A | [Perfect Sandwiches](problems/greedy/0800_2276A-Perfect-Sandwiches) | 800 | `greedy`, `math` | — | [CF](https://codeforces.com/contest/2276/problem/A) |
 | 337A | [Puzzles](problems/greedy/0900_337A-Puzzles) | 900 | `greedy` | — | [CF](https://codeforces.com/contest/337/problem/A) |
+| 580A | [Kefa and First Steps](problems/brute-force/0900_580A-Kefa-and-First-Steps) | 900 | `brute force`, `dp`, `implementation` | — | [CF](https://codeforces.com/contest/580/problem/A) |
 | 1374B | [Multiply by 2, divide by 6](problems/math/0900_1374B-Multiply-by-2-divide-by-6) | 900 | `math` | — | [CF](https://codeforces.com/contest/1374/problem/B) |
 | 1440B | [Sum of Medians](problems/greedy/0900_1440B-Sum-of-Medians) | 900 | `greedy`, `math` | — | [CF](https://codeforces.com/contest/1440/problem/B) |
 | 1475A | [Odd Divisor](problems/math/0900_1475A-Odd-Divisor) | 900 | `math`, `number theory` | — | [CF](https://codeforces.com/contest/1475/problem/A) |
@@ -228,6 +229,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2271B | [MEX Game](problems/games/1000_2271B-MEX-Game) | 1000 | `games` | — | [CF](https://codeforces.com/contest/2271/problem/B) |
 | 2275C | [Unrequited Love](problems/brute-force/1000_2275C-Unrequited-Love) | 1000 | `brute force`, `data structures` | — | [CF](https://codeforces.com/contest/2275/problem/C) |
 | 2276B | [Replace and Compress](problems/implementation/1000_2276B-Replace-and-Compress) | 1000 | `implementation`, `strings` | — | [CF](https://codeforces.com/contest/2276/problem/B) |
+| 166A | [Rank List](problems/binary-search/1100_166A-Rank-List) | 1100 | `binary search`, `implementation`, `sortings` | — | [CF](https://codeforces.com/contest/166/problem/A) |
 | 252A | [Little Xor](problems/brute-force/1100_252A-Little-Xor) | 1100 | `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/252/problem/A) |
 | 456A | [Laptops](problems/sortings/1100_456A-Laptops) | 1100 | `sortings` | — | [CF](https://codeforces.com/contest/456/problem/A) |
 | 919B | [Perfect Number](problems/binary-search/1100_919B-Perfect-Number) | 1100 | `binary search`, `brute force`, `dp`, `implementation`, `number theory` | — | [CF](https://codeforces.com/contest/919/problem/B) |
@@ -342,4 +344,5 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2236E | [Friendly Gifts](problems/brute-force/1700_2236E-Friendly-Gifts) | 1700 | `brute force`, `dp` | — | [CF](https://codeforces.com/contest/2236/problem/E) |
 | 15B | [Laser](problems/math/1800_15B-Laser) | 1800 | `math` | — | [CF](https://codeforces.com/contest/15/problem/B) |
 | 300C | [Beautiful Numbers](problems/brute-force/1800_300C-Beautiful-Numbers) | 1800 | `brute force`, `combinatorics` | — | [CF](https://codeforces.com/contest/300/problem/C) |
+| 1409E | [Two Platforms](problems/binary-search/1800_1409E-Two-Platforms) | 1800 | `binary search`, `dp`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/1409/problem/E) |
 | 2106E | [Wolf](problems/binary-search/1800_2106E-Wolf) | 1800 | `binary search`, `greedy`, `math` | — | [CF](https://codeforces.com/contest/2106/problem/E) |
