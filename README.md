@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 259
-- **With source attached:** 0 / 259
-- **Longest streak:** 8 days  |  **Current streak:** 8 days
+- **Total solved:** 260
+- **With source attached:** 0 / 260
+- **Longest streak:** 8 days  |  **Current streak:** 0 days
 - **Contest rating:** 1212 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 259 |
+| C++ | 260 |
 
 ### By rating
 
@@ -41,7 +41,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 0900 | 31 |
 | 1000 | 27 |
 | 1100 | 26 |
-| 1200 | 35 |
+| 1200 | 36 |
 | 1300 | 20 |
 | 1400 | 8 |
 | 1500 | 10 |
@@ -59,13 +59,13 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | `implementation` | 70 |
 | `brute force` | 57 |
 | `sortings` | 40 |
+| `constructive algorithms` | 35 |
 | `binary search` | 35 |
-| `constructive algorithms` | 34 |
 | `number theory` | 33 |
 | `strings` | 23 |
+| `data structures` | 23 |
 | `dp` | 23 |
-| `data structures` | 22 |
-| `two pointers` | 18 |
+| `two pointers` | 19 |
 | `bitmasks` | 13 |
 | `combinatorics` | 11 |
 | `games` | 11 |
@@ -274,6 +274,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1692E | [Binary Deque](problems/binary-search/1200_1692E-Binary-Deque) | 1200 | `binary search`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/1692/problem/E) |
 | 1738B | [Prefix Sum Addicts](problems/constructive-algorithms/1200_1738B-Prefix-Sum-Addicts) | 1200 | `constructive algorithms`, `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/1738/problem/B) |
 | 1790D | [Matryoshkas](problems/data-structures/1200_1790D-Matryoshkas) | 1200 | `data structures`, `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/1790/problem/D) |
+| 1793C | [Dora and Search](problems/constructive-algorithms/1200_1793C-Dora-and-Search) | 1200 | `constructive algorithms`, `data structures`, `two pointers` | — | [CF](https://codeforces.com/contest/1793/problem/C) |
 | 1800D | [Remove Two Letters](problems/data-structures/1200_1800D-Remove-Two-Letters) | 1200 | `data structures`, `greedy`, `hashing`, `strings` | — | [CF](https://codeforces.com/contest/1800/problem/D) |
 | 1832C | [Contrast Value](problems/greedy/1200_1832C-Contrast-Value) | 1200 | `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1832/problem/C) |
 | 1857C | [Assembly via Minimums](problems/greedy/1200_1857C-Assembly-via-Minimums) | 1200 | `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/1857/problem/C) |
