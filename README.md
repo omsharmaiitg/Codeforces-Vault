@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 268
-- **With source attached:** 0 / 268
-- **Longest streak:** 10 days  |  **Current streak:** 0 days
+- **Total solved:** 269
+- **With source attached:** 0 / 269
+- **Longest streak:** 11 days  |  **Current streak:** 0 days
 - **Contest rating:** 1212 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 268 |
+| C++ | 269 |
 
 ### By rating
 
@@ -42,7 +42,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1000 | 28 |
 | 1100 | 26 |
 | 1200 | 38 |
-| 1300 | 23 |
+| 1300 | 24 |
 | 1400 | 8 |
 | 1500 | 10 |
 | 1600 | 9 |
@@ -63,9 +63,9 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | `binary search` | 39 |
 | `number theory` | 36 |
 | `constructive algorithms` | 36 |
-| `dp` | 25 |
+| `dp` | 26 |
+| `strings` | 24 |
 | `data structures` | 24 |
-| `strings` | 23 |
 | `two pointers` | 23 |
 | `bitmasks` | 13 |
 | `combinatorics` | 11 |
@@ -303,6 +303,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 600B | [Queries about less or equal elements](problems/binary-search/1300_600B-Queries-about-less-or-equal-elements) | 1300 | `binary search`, `data structures`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/600/problem/B) |
 | 665C | [Simple Strings](problems/dp/1300_665C-Simple-Strings) | 1300 | `dp`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/665/problem/C) |
 | 1005C | [Summarize to the Power of Two](problems/brute-force/1300_1005C-Summarize-to-the-Power-of-Two) | 1300 | `brute force`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1005/problem/C) |
+| 1178B | [WOW Factor](problems/dp/1300_1178B-WOW-Factor) | 1300 | `dp`, `strings` | — | [CF](https://codeforces.com/contest/1178/problem/B) |
 | 1424G | [Years](problems/data-structures/1300_1424G-Years) | 1300 | `data structures`, `sortings` | — | [CF](https://codeforces.com/contest/1424/problem/G) |
 | 1470A | [Strange Birthday Party](problems/binary-search/1300_1470A-Strange-Birthday-Party) | 1300 | `binary search`, `dp`, `greedy`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/1470/problem/A) |
 | 1476B | [Inflation](problems/binary-search/1300_1476B-Inflation) | 1300 | `binary search`, `brute force`, `greedy`, `math` | — | [CF](https://codeforces.com/contest/1476/problem/B) |
