@@ -2,10 +2,10 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 275
-- **With source attached:** 0 / 275
-- **Longest streak:** 14 days  |  **Current streak:** 14 days
-- **Contest rating:** 1212 (max 1299)
+- **Total solved:** 281
+- **With source attached:** 0 / 281
+- **Longest streak:** 15 days  |  **Current streak:** 15 days
+- **Contest rating:** 1255 (max 1299)
 
 ## 📊 Analytics
 
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 275 |
+| C++ | 281 |
 
 ### By rating
 
@@ -42,33 +42,33 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1000 | 29 |
 | 1100 | 27 |
 | 1200 | 38 |
-| 1300 | 25 |
+| 1300 | 26 |
 | 1400 | 8 |
 | 1500 | 10 |
 | 1600 | 9 |
 | 1700 | 6 |
 | 1800 | 4 |
 | 2000 | 1 |
-| Unrated | 11 |
+| Unrated | 16 |
 
 ### By tag
 
 | Tag | Count |
 |---|---|
-| `math` | 123 |
-| `greedy` | 115 |
+| `math` | 128 |
+| `greedy` | 117 |
 | `implementation` | 73 |
 | `brute force` | 59 |
 | `sortings` | 44 |
+| `number theory` | 42 |
 | `binary search` | 40 |
-| `number theory` | 39 |
 | `constructive algorithms` | 38 |
 | `dp` | 26 |
 | `strings` | 25 |
 | `data structures` | 25 |
 | `two pointers` | 24 |
-| `bitmasks` | 14 |
-| `combinatorics` | 11 |
+| `bitmasks` | 15 |
+| `combinatorics` | 12 |
 | `games` | 11 |
 | `geometry` | 5 |
 | `dfs and similar` | 5 |
@@ -96,9 +96,14 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2293A | [Sticky Key](problems/implementation/Unrated_2293A-Sticky-Key) | ? | `implementation`, `strings` | — | [CF](https://codeforces.com/contest/2293/problem/A) |
 | 2293B | [Divisibility and XOR](problems/bitmasks/Unrated_2293B-Divisibility-and-XOR) | ? | `bitmasks`, `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2293/problem/B) |
 | 2293C | [Suitable Pairs](problems/data-structures/Unrated_2293C-Suitable-Pairs) | ? | `data structures`, `implementation`, `math`, `two pointers` | — | [CF](https://codeforces.com/contest/2293/problem/C) |
+| 2293D | [Weight of All Permutations](problems/combinatorics/Unrated_2293D-Weight-of-All-Permutations) | ? | `combinatorics`, `math` | — | [CF](https://codeforces.com/contest/2293/problem/D) |
 | 2294A | [Domino String](problems/greedy/Unrated_2294A-Domino-String) | ? | `greedy` | — | [CF](https://codeforces.com/contest/2294/problem/A) |
 | 2294B | [Koshary II](problems/constructive-algorithms/Unrated_2294B-Koshary-II) | ? | `constructive algorithms`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/B) |
 | 2294C | [Double Split Experiment](problems/brute-force/Unrated_2294C-Double-Split-Experiment) | ? | `brute force`, `data structures`, `math` | — | [CF](https://codeforces.com/contest/2294/problem/C) |
+| 2297A | [Insert a Number](problems/greedy/Unrated_2297A-Insert-a-Number) | ? | `greedy` | — | [CF](https://codeforces.com/contest/2297/problem/A) |
+| 2297B | [Cut by GCD](problems/math/Unrated_2297B-Cut-by-GCD) | ? | `math`, `number theory` | — | [CF](https://codeforces.com/contest/2297/problem/B) |
+| 2297C | [MEX and XOR](problems/bitmasks/Unrated_2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | — | [CF](https://codeforces.com/contest/2297/problem/C) |
+| 2297D1 | [Add and Protect (easy version)](problems/math/Unrated_2297D1-Add-and-Protect-easy-version) | ? | `math`, `number theory` | — | [CF](https://codeforces.com/contest/2297/problem/D1) |
 | 105669I | [Partition](problems/untagged/Unrated_105669I-Partition) | ? |  | — | [CF](https://codeforces.com/contest/105669/problem/I) |
 | 4A | [Watermelon](problems/brute-force/0800_4A-Watermelon) | 800 | `brute force`, `math` | — | [CF](https://codeforces.com/contest/4/problem/A) |
 | 14A | [Letter](problems/implementation/0800_14A-Letter) | 800 | `implementation` | — | [CF](https://codeforces.com/contest/14/problem/A) |
@@ -309,6 +314,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 665C | [Simple Strings](problems/dp/1300_665C-Simple-Strings) | 1300 | `dp`, `greedy`, `strings` | — | [CF](https://codeforces.com/contest/665/problem/C) |
 | 1005C | [Summarize to the Power of Two](problems/brute-force/1300_1005C-Summarize-to-the-Power-of-Two) | 1300 | `brute force`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1005/problem/C) |
 | 1178B | [WOW Factor](problems/dp/1300_1178B-WOW-Factor) | 1300 | `dp`, `strings` | — | [CF](https://codeforces.com/contest/1178/problem/B) |
+| 1294C | [Product of Three Numbers](problems/greedy/1300_1294C-Product-of-Three-Numbers) | 1300 | `greedy`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1294/problem/C) |
 | 1424G | [Years](problems/data-structures/1300_1424G-Years) | 1300 | `data structures`, `sortings` | — | [CF](https://codeforces.com/contest/1424/problem/G) |
 | 1470A | [Strange Birthday Party](problems/binary-search/1300_1470A-Strange-Birthday-Party) | 1300 | `binary search`, `dp`, `greedy`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/1470/problem/A) |
 | 1476B | [Inflation](problems/binary-search/1300_1476B-Inflation) | 1300 | `binary search`, `brute force`, `greedy`, `math` | — | [CF](https://codeforces.com/contest/1476/problem/B) |
