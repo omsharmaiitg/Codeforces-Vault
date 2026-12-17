@@ -4,7 +4,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 - **Total solved:** 290
 - **With source attached:** 0 / 290
-- **Longest streak:** 16 days  |  **Current streak:** 16 days
+- **Longest streak:** 16 days  |  **Current streak:** 0 days
 - **Contest rating:** 1255 (max 1299)
 
 ## 📊 Analytics
