@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 288
-- **With source attached:** 0 / 288
-- **Longest streak:** 15 days  |  **Current streak:** 0 days
+- **Total solved:** 290
+- **With source attached:** 0 / 290
+- **Longest streak:** 16 days  |  **Current streak:** 16 days
 - **Contest rating:** 1255 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 288 |
+| C++ | 290 |
 
 ### By rating
 
@@ -44,25 +44,26 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1200 | 38 |
 | 1300 | 31 |
 | 1400 | 9 |
-| 1500 | 10 |
+| 1500 | 11 |
 | 1600 | 10 |
 | 1700 | 6 |
 | 1800 | 4 |
 | 2000 | 1 |
+| 2200 | 1 |
 | Unrated | 16 |
 
 ### By tag
 
 | Tag | Count |
 |---|---|
-| `math` | 133 |
+| `math` | 134 |
 | `greedy` | 119 |
-| `implementation` | 73 |
+| `implementation` | 74 |
 | `brute force` | 61 |
-| `number theory` | 47 |
+| `number theory` | 48 |
 | `sortings` | 44 |
 | `binary search` | 43 |
-| `constructive algorithms` | 38 |
+| `constructive algorithms` | 40 |
 | `dp` | 27 |
 | `data structures` | 26 |
 | `strings` | 25 |
@@ -346,6 +347,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 2038L | [Bridge Renovation](problems/brute-force/1400_2038L-Bridge-Renovation) | 1400 | `brute force`, `dp`, `greedy`, `math`, `two pointers` | — | [CF](https://codeforces.com/contest/2038/problem/L) |
 | 2038C | [DIY](problems/data-structures/1400_2038C-DIY) | 1400 | `data structures`, `geometry`, `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/2038/problem/C) |
 | 2045C | [Saraga](problems/greedy/1400_2045C-Saraga) | 1400 | `greedy`, `strings` | — | [CF](https://codeforces.com/contest/2045/problem/C) |
+| 271C | [Secret](problems/constructive-algorithms/1500_271C-Secret) | 1500 | `constructive algorithms`, `implementation` | — | [CF](https://codeforces.com/contest/271/problem/C) |
 | 545C | [Woodcutters](problems/dp/1500_545C-Woodcutters) | 1500 | `dp`, `greedy` | — | [CF](https://codeforces.com/contest/545/problem/C) |
 | 670D2 | [Magic Powder - 2](problems/binary-search/1500_670D2-Magic-Powder---2) | 1500 | `binary search`, `implementation` | — | [CF](https://codeforces.com/contest/670/problem/D2) |
 | 702C | [Cellular Network](problems/binary-search/1500_702C-Cellular-Network) | 1500 | `binary search`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/702/problem/C) |
@@ -377,3 +379,4 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1409E | [Two Platforms](problems/binary-search/1800_1409E-Two-Platforms) | 1800 | `binary search`, `dp`, `sortings`, `two pointers` | — | [CF](https://codeforces.com/contest/1409/problem/E) |
 | 2106E | [Wolf](problems/binary-search/1800_2106E-Wolf) | 1800 | `binary search`, `greedy`, `math` | — | [CF](https://codeforces.com/contest/2106/problem/E) |
 | 1156C | [Match Points](problems/binary-search/2000_1156C-Match-Points) | 2000 | `binary search`, `greedy`, `sortings`, `ternary search`, `two pointers` | — | [CF](https://codeforces.com/contest/1156/problem/C) |
+| 271E | [Three Horses](problems/constructive-algorithms/2200_271E-Three-Horses) | 2200 | `constructive algorithms`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/271/problem/E) |
