@@ -2,9 +2,9 @@
 
 Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](https://codeforces.com/profile/om_sharma_)**.
 
-- **Total solved:** 290
-- **With source attached:** 0 / 290
-- **Longest streak:** 16 days  |  **Current streak:** 0 days
+- **Total solved:** 291
+- **With source attached:** 0 / 291
+- **Longest streak:** 17 days  |  **Current streak:** 17 days
 - **Contest rating:** 1255 (max 1299)
 
 ## 📊 Analytics
@@ -31,7 +31,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 
 | Language | Solved |
 |---|---|
-| C++ | 290 |
+| C++ | 291 |
 
 ### By rating
 
@@ -43,7 +43,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 1100 | 27 |
 | 1200 | 38 |
 | 1300 | 31 |
-| 1400 | 9 |
+| 1400 | 10 |
 | 1500 | 11 |
 | 1600 | 10 |
 | 1700 | 6 |
@@ -57,15 +57,15 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | Tag | Count |
 |---|---|
 | `math` | 134 |
-| `greedy` | 119 |
+| `greedy` | 120 |
 | `implementation` | 74 |
 | `brute force` | 61 |
 | `number theory` | 48 |
-| `sortings` | 44 |
+| `sortings` | 45 |
 | `binary search` | 43 |
-| `constructive algorithms` | 40 |
+| `constructive algorithms` | 41 |
+| `data structures` | 27 |
 | `dp` | 27 |
-| `data structures` | 26 |
 | `strings` | 25 |
 | `two pointers` | 25 |
 | `bitmasks` | 15 |
@@ -341,6 +341,7 @@ Auto-generated archive of accepted Codeforces submissions for **[om_sharma_](htt
 | 279B | [Books](problems/binary-search/1400_279B-Books) | 1400 | `binary search`, `brute force`, `implementation`, `two pointers` | — | [CF](https://codeforces.com/contest/279/problem/B) |
 | 670D1 | [Magic Powder - 1](problems/binary-search/1400_670D1-Magic-Powder---1) | 1400 | `binary search`, `brute force`, `implementation` | — | [CF](https://codeforces.com/contest/670/problem/D1) |
 | 1201C | [Maximum Median](problems/binary-search/1400_1201C-Maximum-Median) | 1400 | `binary search`, `greedy`, `math`, `sortings` | — | [CF](https://codeforces.com/contest/1201/problem/C) |
+| 1348B | [Phoenix and Beauty](problems/constructive-algorithms/1400_1348B-Phoenix-and-Beauty) | 1400 | `constructive algorithms`, `data structures`, `greedy`, `sortings` | — | [CF](https://codeforces.com/contest/1348/problem/B) |
 | 1714E | [Add Modulo 10](problems/brute-force/1400_1714E-Add-Modulo-10) | 1400 | `brute force`, `math`, `number theory` | — | [CF](https://codeforces.com/contest/1714/problem/E) |
 | 1907D | [Jumping Through Segments](problems/binary-search/1400_1907D-Jumping-Through-Segments) | 1400 | `binary search`, `constructive algorithms` | — | [CF](https://codeforces.com/contest/1907/problem/D) |
 | 1974D | [Ingenuity-2](problems/constructive-algorithms/1400_1974D-Ingenuity-2) | 1400 | `constructive algorithms`, `greedy`, `implementation` | — | [CF](https://codeforces.com/contest/1974/problem/D) |
